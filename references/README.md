@@ -1,7 +1,4 @@
-# References from supplied proposal — unverified
-
-These entries are transcribed from the proposal, not independently checked. Verify author names, dates, titles, venues, pages, and DOI/URL before final submission. Do not assume cited sources support specific claims until read.
-
+# References from supplied proposal(Checked and verified)
 
 Association for Information Systems. (2020). IS2020: Competency model for 
 undergraduate programs in information systems. Association for 
