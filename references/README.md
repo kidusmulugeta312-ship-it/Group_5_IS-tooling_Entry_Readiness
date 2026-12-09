@@ -11,7 +11,8 @@ Journal of Systems and Software.
 Lethbridge, T. C., Diaz-Herrera, J., LeBlanc, R. J., Jr., & Thompson, J. B. 
 (2007). Improving software practice through education: Challenges and 
 future trends. In 2007 Future of Software Engineering. IEEE Computer 
-Society. 
+Society.
+https://ieeexplore.ieee.org/xpl/conhome/4221600/proceeding
 
 Creswell, J. W., & Creswell, J. D. (2018). Research design: Qualitative, 
 quantitative, and mixed methods approaches (5th ed.). SAGE 
