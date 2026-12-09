@@ -1,4 +1,4 @@
-# Participant information and consent — draft, not approved
+# Participant information and consent 
 Study: IS software tooling gaps and graduate entry readiness.
 Purpose: understand learning opportunities, workplace tool requirements, and readiness in firms and freelance work.
 Participation consists of a questionnaire; an optional separate interview may be offered. Participation is voluntary. You may skip any question or stop before submission without penalty. Do not disclose client information, employer secrets, names, or contact details in responses.
