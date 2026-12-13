@@ -1,4 +1,4 @@
-# Proposal revision checklist — not yet completed
+# Proposal revision checklist
 - Define the local geographic market and participating institutions.
 - Confirm participant eligibility, sampling strategy, target sample size, and recruitment dates.
 - Separate final-year students (perceived preparedness only) from graduates with actual workplace outcomes.
